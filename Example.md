@@ -1,5 +1,3 @@
-# Example
-
 To run the example:
 
 ```bash
